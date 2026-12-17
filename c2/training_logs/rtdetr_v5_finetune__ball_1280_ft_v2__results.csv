@@ -1,0 +1,2 @@
+epoch,time,train/giou_loss,train/cls_loss,train/l1_loss,metrics/precision(B),metrics/recall(B),metrics/mAP50(B),metrics/mAP50-95(B),val/giou_loss,val/cls_loss,val/l1_loss,lr/pg0,lr/pg1,lr/pg2
+1,1824.12,2.08504,0.12946,0.33428,0,0,0,0,2.0199,0.00393,0.7972,0.0668406,0.00016663,0.00016663

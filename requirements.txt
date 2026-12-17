@@ -1,0 +1,8 @@
+ultralytics
+numpy
+opencv-python
+scipy
+torch
+torchvision
+trackeval @ git+https://github.com/JonathonLuiten/TrackEval.git
+scikit-learn
