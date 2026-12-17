@@ -1,0 +1,24 @@
+# 데이터·가중치 (SoccerNet NDA)
+data/
+datasets/
+*.zip
+*.pt
+*.pth
+*.onnx
+*.engine
+*.ckpt
+
+# 영상·이미지·결과
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+outputs/
+runs/
+
+# 기타
+__pycache__/
+.ipynb_checkpoints/
+.env
